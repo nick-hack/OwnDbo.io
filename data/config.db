@@ -1,0 +1,8 @@
+save_config("theme","dark");
+save_config("language","english");
+save_config("volume","90");theme=dark
+language=english
+theme=light
+language=english
+theme=dark
+theme=dark

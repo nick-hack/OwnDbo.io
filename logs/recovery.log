@@ -1,0 +1,6 @@
+Recovered : BEGIN TRANSACTION
+Recovered : INSERT USER admin
+Recovered : UPDATE PACKAGE VSCode
+Recovered : COMMIT
+
+CHECKPOINT CREATED
